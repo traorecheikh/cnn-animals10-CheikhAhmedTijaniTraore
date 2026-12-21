@@ -2,6 +2,8 @@
 
 Devoir partie 7 - Master IA, cohorte de mars.
 
+Vidéo de présentation : https://drive.google.com/file/d/1NfEHop-NeMnhGk17CR2GTUggln9msqQq/view?usp=sharing
+
 Classification des 10 classes d'Animals-10 avec un CNN entraîné de zéro et un ConvNeXt-Tiny pré-entraîné sur ImageNet. Chaque modèle est entraîné avec SGD et avec AdamW (4 expériences).
 
 ## Résultats
