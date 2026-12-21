@@ -1,0 +1,12 @@
+{
+  "cane": 0,
+  "cavallo": 1,
+  "elefante": 2,
+  "farfalla": 3,
+  "gallina": 4,
+  "gatto": 5,
+  "mucca": 6,
+  "pecora": 7,
+  "ragno": 8,
+  "scoiattolo": 9
+}

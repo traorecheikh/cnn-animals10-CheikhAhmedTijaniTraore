@@ -1,0 +1,11 @@
+n,fichier,vrai,prédit,confiance
+1,mucca/OIP-Clk22EfdRb623jSiUv3E6wHaEc.jpeg,Vache,Poule,0.9700554609298706
+2,mucca/OIP-G725phaTAmA_QdNdnqIWTwHaE8.jpeg,Vache,Cheval,0.9287726879119873
+3,scoiattolo/OIP-uw1eVwUgXCHiBkVA5yU-wwHaFj.jpeg,Écureuil,Chien,0.9164395928382874
+4,cavallo/OIP-31ti3qDy1_HKdhIAc11mJAHaD0.jpeg,Cheval,Poule,0.8962659239768982
+5,cane/OIP-hJLO4eEhMDqUpyKHXzfiHwHaEK.jpeg,Chien,Poule,0.8891892433166504
+6,farfalla/OIP-sv0Fa6e8tfGEbdouczQq_gHaFg.jpeg,Papillon,Araignée,0.8884785175323486
+7,mucca/OIP-5y9K0LVUK0k79DL29hwEGwHaE9.jpeg,Vache,Mouton,0.8855998516082764
+8,farfalla/ea37b80f2bf6073ed1584d05fb1d4e9fe777ead218ac104497f5c97faee8b1b8_640.jpg,Papillon,Araignée,0.8782823085784912
+9,ragno/ea37b9072af7043ed1584d05fb1d4e9fe777ead218ac104497f5c97ca5edb3bd_640.jpg,Araignée,Papillon,0.8754444122314453
+10,pecora/OIP-cQF5bHVHpiP4IP94Q0XPmwHaF6.jpeg,Mouton,Vache,0.8747747540473938

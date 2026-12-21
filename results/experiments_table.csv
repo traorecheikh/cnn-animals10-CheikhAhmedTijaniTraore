@@ -1,0 +1,5 @@
+,family,optimizer,lr,backbone_mult,weight_decay,batch_size,max_epochs,patience,label_smoothing,trainable_params,best_epoch,epochs_run,best_val_f1_macro,train_time_min
+A1,scratch,sgd,0.1,,0.0005,64,60,10,0.1,11191594,60,60,0.9473,30.8
+A2,scratch,adamw,0.002,,0.05,64,60,10,0.1,11191594,53,60,0.9413,31.4
+B1,transfer,sgd,0.01,0.1,0.0001,64,60,10,0.1,27827818,34,44,0.9905,83.3
+B2,transfer,adamw,0.001,0.1,0.05,64,60,10,0.1,27827818,17,27,0.9869,48.8

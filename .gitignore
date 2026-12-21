@@ -1,0 +1,14 @@
+data/
+*.zip
+*.pt
+*.pth
+checkpoints/
+runs/
+wandb/
+.ipynb_checkpoints/
+.env
+kaggle.json
+.venv/
+__pycache__/
+*.mp4
+video/

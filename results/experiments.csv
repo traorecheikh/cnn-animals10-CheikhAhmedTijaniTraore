@@ -1,0 +1,5 @@
+tag,batch_size,max_epochs,patience,warmup_epochs,label_smoothing,num_workers,seed,clip,family,optimizer,weight_decay,lr,trainable_params,best_epoch,best_val_f1_macro,epochs_run,train_time_min,gpu,backbone_mult
+A1,64,60,10,1,0.1,12,42,5.0,scratch,sgd,0.0005,0.1,11191594,60,0.9473328562408367,60,30.835998903750077,NVIDIA RTX A2000 8GB Laptop GPU,
+A2,64,60,10,1,0.1,12,42,5.0,scratch,adamw,0.05,0.002,11191594,53,0.9412671701106895,60,31.376925038950016,NVIDIA RTX A2000 8GB Laptop GPU,
+B1,64,60,10,1,0.1,12,42,5.0,transfer,sgd,0.0001,0.01,27827818,34,0.9905121859629654,44,83.30926725236665,NVIDIA RTX A2000 8GB Laptop GPU,0.1
+B2,64,60,10,1,0.1,12,42,5.0,transfer,adamw,0.05,0.001,27827818,17,0.9868792945335507,27,48.753581256233396,NVIDIA RTX A2000 8GB Laptop GPU,0.1
